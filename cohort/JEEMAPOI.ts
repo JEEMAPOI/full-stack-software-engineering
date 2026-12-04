@@ -7,7 +7,7 @@ interface CohortMember {
 }
 
 const member: CohortMember = {
-    name: "JEEMAPOI",
+    name: "Abdirahman Yahye Iman",
     location: "Nairobi, Kenya",
     goals: [
         "Learn TypeScript",
