@@ -1,7 +1,7 @@
  import { Controller, Get, Query, Param, Post, Body } from '@nestjs/common';
 import { CommunitiesService } from './communities.service';
 
-@Controller('api/communities')
+@Controller('communities')
 export class CommunitiesController {
   constructor(private readonly communitiesService: CommunitiesService) {}
 
